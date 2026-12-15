@@ -5,4 +5,4 @@ Website for Tenet Square, a whole 2-bedroom holiday home in Kakamega Town, Kenya
 Plain HTML/CSS/JS, hosted free on GitHub Pages. Bookings go to WhatsApp (0794 325 425).
 
 ## Meta Pixel
-Open `index.html`, find `YOUR_PIXEL_ID` and replace it with your Pixel ID from Meta Events Manager. The site then tracks PageView, Contact (WhatsApp clicks) and Lead (booking form).
+Pixel ID `1510572530997672` ("Tenet Square Website" dataset) is set in `index.html`. The site tracks PageView, Contact (WhatsApp clicks) and Lead (booking form).
